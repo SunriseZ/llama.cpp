@@ -1,0 +1,1 @@
+pyinstaller --noconfirm --onefile --windowed --name QwenDesk21 --icon desk.ico --add-data "desk.ico;." --distpath ../outputs --exclude-module numpy --exclude-module tkinter --exclude-module PIL desk.py
